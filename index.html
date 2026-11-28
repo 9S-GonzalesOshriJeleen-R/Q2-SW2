@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 Seatwork 2</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- BOOTSTRAP/BS5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+</head>
+<body>
+    <!-- NAV BAR -->
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark fixed-top">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="javascript:void(0)"><img src="LOGO.png" width="60"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Enroll</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Contact Us</a>
+        </li>
+
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-primary" type="button">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- BODY -->
+
+<br><br><br><br><br><br>
+
+<div class="ms-5 me-5 mb-5">
+    <div class="row g-4 align-items-start justify-content-between">
+
+        <!-- Table -->
+        <div class="col-6">
+            <div class="mb-3 p-3 bg-primary text-center text-white">
+                <h1>School Office Hours</h1>
+            </div>
+
+            <div class="bg-white rounded p-2">
+                <table class="table table-striped text-center mb-0">
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Office Hours</th>
+                            <th>Department</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>8:00 AM - 4:00 PM</td>
+                            <td>Registrar's Office</td>
+                        </tr>
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>8:00 AM - 4:00 PM</td>
+                            <td>Accounting's Office</td>
+                        </tr>
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>8:00 AM - 4:00 PM</td>
+                            <td>Guidance Office</td>
+                        </tr>
+                        <tr>
+                            <td>Thursday</td>
+                            <td>8:00 AM - 4:00 PM</td>
+                            <td>Principal's Office</td>
+                        </tr>
+                        <tr>
+                            <td>Friday</td>
+                            <td>8:00 AM - 3:00 PM</td>
+                            <td>Admin Office</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="col-lg-4">
+            <div class="bg-white rounded p-5">
+                <form action="" method="post">
+
+                    <h2>Contact Us</h2>
+
+                    <div class="form-group">
+                        <label for="form-name" class="form-label">Full Name:</label> 
+                        <input type="text" name="username" id="form-name" placeholder="Enter Full Name" class="textinput form-control">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-email" class="form-label">Email:</label> 
+                        <input type="email" name="emailaddress" id="form-email" placeholder="Enter Email Adress" class="textinput form-control">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-tel" class="form-label">Subject:</label> 
+                        <input type="tel" name="telephone" id="form-tel" placeholder="Enter subject" class="textinput form-control">
+                    </div>
+
+                    <label for="form-story" class="form-label">Message:</label> 
+                    <textarea name="story" maxlength="600" id="form-story" placeholder="Type Message Here" class="textinput form-control"></textarea>
+                    
+                    <br>
+                        
+                    <input type="button" class="btn btn-primary text-center mt-4" value="Send Message">
+                </form>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer bg-dark">
+<p>© 2026 | Oshri Jeleen Gonzales | 9-Sapphire</p>
+</div>
+
+</body>
+</html>
